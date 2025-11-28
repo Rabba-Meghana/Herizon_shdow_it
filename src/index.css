@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 50% 5%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 40% 8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 45% 10%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 195 100% 55%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 270 80% 60%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 30% 15%;
+    --muted-foreground: 220 10% 60%;
+
+    --accent: 280 70% 65%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 30% 20%;
+    --input: 220 35% 12%;
+    --ring: 195 100% 55%;
+
+    --radius: 0.75rem;
+
+    --neon-blue: 195 100% 55%;
+    --neon-cyan: 180 100% 50%;
+    --deep-indigo: 240 80% 25%;
+    --electric-purple: 270 80% 60%;
+    --cyber-pink: 330 75% 65%;
+    
+    --glass-bg: 220 40% 10%;
+    --glass-border: 195 100% 55%;
+    --glow-color: 195 100% 55%;
+
+    --sidebar-background: 220 45% 8%;
+    --sidebar-foreground: 210 40% 95%;
+    --sidebar-primary: 195 100% 55%;
+    --sidebar-primary-foreground: 210 40% 98%;
+    --sidebar-accent: 220 40% 12%;
+    --sidebar-accent-foreground: 210 40% 95%;
+    --sidebar-border: 220 30% 20%;
+    --sidebar-ring: 195 100% 55%;
+  }
+
+  .dark {
+    --background: 220 50% 5%;
+    --foreground: 210 40% 98%;
+
+    --card: 220 40% 8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 220 45% 10%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 195 100% 55%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 270 80% 60%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 220 30% 15%;
+    --muted-foreground: 220 10% 60%;
+
+    --accent: 280 70% 65%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 30% 20%;
+    --input: 220 35% 12%;
+    --ring: 195 100% 55%;
+
+    --neon-blue: 195 100% 55%;
+    --neon-cyan: 180 100% 50%;
+    --deep-indigo: 240 80% 25%;
+    --electric-purple: 270 80% 60%;
+    --cyber-pink: 330 75% 65%;
+    
+    --glass-bg: 220 40% 10%;
+    --glass-border: 195 100% 55%;
+    --glow-color: 195 100% 55%;
+
+    --sidebar-background: 220 45% 8%;
+    --sidebar-foreground: 210 40% 95%;
+    --sidebar-primary: 195 100% 55%;
+    --sidebar-primary-foreground: 210 40% 98%;
+    --sidebar-accent: 220 40% 12%;
+    --sidebar-accent-foreground: 210 40% 95%;
+    --sidebar-border: 220 30% 20%;
+    --sidebar-ring: 195 100% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-glass-bg/30 backdrop-blur-xl border border-glass-border/40 rounded-lg shadow-2xl;
+    box-shadow: 0 0 20px hsl(var(--neon-blue) / 0.2),
+                inset 0 0 30px hsl(var(--neon-blue) / 0.05);
+  }
+  
+  .neon-glow {
+    text-shadow: 0 0 20px hsl(var(--neon-blue) / 0.8),
+                 0 0 40px hsl(var(--neon-cyan) / 0.5),
+                 0 0 60px hsl(var(--neon-blue) / 0.3);
+  }
+  
+  .neon-border {
+    box-shadow: 0 0 20px hsl(var(--neon-blue) / 0.6),
+                inset 0 0 20px hsl(var(--neon-blue) / 0.15);
+  }
+  
+  .gradient-cyber {
+    background: linear-gradient(135deg, 
+                hsl(var(--deep-indigo) / 0.4) 0%, 
+                hsl(var(--electric-purple) / 0.2) 50%,
+                hsl(var(--neon-blue) / 0.15) 100%);
+  }
+
+  .holographic {
+    background: linear-gradient(135deg,
+                hsl(var(--neon-blue) / 0.1) 0%,
+                hsl(var(--electric-purple) / 0.1) 50%,
+                hsl(var(--cyber-pink) / 0.1) 100%);
+  }
+}
